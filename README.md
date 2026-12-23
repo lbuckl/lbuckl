@@ -6,7 +6,6 @@
 
 ---
 ### :man_technologist: About Me :
-#### :hammer_and_wrench: 5 лет работал инженером-программистом в сфере автоматизированных систем управления
 #### :computer: в андроид разработке с 2021 года
 #### :writing_hand: C++, Java, Kotlin
 
